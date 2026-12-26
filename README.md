@@ -145,12 +145,19 @@ Runtime files such as `register.db`, `config.json`, `bot.log`, `offset.txt`, and
 
 ---
 
-## 📬 Contact
+### 📬 Contact
 
-- 💻 GitHub: [@Shahzadhpr](https://github.com/Shahzadhpr)
-- 💼 LinkedIn: [Shahzad Hassanpour](https://www.linkedin.com/in/shahzadhassanpour)
-- ✈️ Telegram: [@Shahzad_hpr](https://t.me/Shahzad_hpr)
-- 🛡️ Web penetration testing channel (Persian): [WebSec](https://t.me/WebSec_FA)
+<div align="left">
+  <a href="https://www.linkedin.com/in/shahzadhassanpour" target="_blank" style="display: inline-block; margin-right: 10px; vertical-align: middle;">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" height="35" width="35" alt="LinkedIn"/>
+  </a>
+  <a href="https://t.me/Shahzad_hpr" target="_blank" style="display: inline-block; margin-right: 10px; vertical-align: middle;">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" height="35" width="35" alt="Telegram"/>
+  </a>
+  <a href="mailto:hprshahzad29@gmail.com" target="_blank" style="display: inline-block; margin-right: 10px; vertical-align: middle;">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Gmail_Icon.png" height="35" width="35" alt="Email"/>
+  </a>
+</div>
 
 ## ⭐ Support & Feedback
 
