@@ -1,0 +1,18 @@
+[Unit]
+Description=Telegram event-registration bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Change User and the paths below to match your server.
+User=your-user
+WorkingDirectory=/path/to/telegram-event-register-bot
+# Put BOT_TOKEN and ADMIN_IDS in this file (chmod 600), never in the repo.
+EnvironmentFile=/path/to/telegram-event-register-bot/.env
+ExecStart=/usr/bin/python3 /path/to/telegram-event-register-bot/src/bot.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

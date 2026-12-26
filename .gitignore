@@ -1,0 +1,19 @@
+# Secrets & local config — never commit these
+.env
+config.json
+
+# Runtime data (contains students' personal data)
+register.db
+*.db
+offset.txt
+states.json
+bot.lock
+
+# Logs & exports
+bot.log
+*.log
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
