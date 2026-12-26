@@ -7,8 +7,7 @@
 
 A reusable Persian **Telegram bot for multi-event student registration**. Students register step by step through a clean, guided flow, while the admin creates events, controls capacity, and exports full registration lists as **Excel files** — all from inside Telegram.
 
-Built and used for student workshops and events at Islamic Azad University, Shahrood branch:
-[@AzadShahroodRegisterBot](https://t.me/AzadShahroodRegisterBot)
+Built and used for student workshops and events at Islamic Azad University, Shahrood branch.
 
 ---
 
@@ -24,6 +23,16 @@ Built and used for student workshops and events at Islamic Azad University, Shah
 - 📋 **Stats and paginated lists** of registrations inside the bot
 - 🔐 **Secure token handling** — the token is read only from an environment variable, never hard-coded
 - 🪶 **Lightweight, no framework** — Python standard library only, plus `openpyxl` for Excel; SQLite database
+
+## 📸 Screenshots
+
+| Student view — active events | Admin dashboard |
+|---|---|
+| ![Home](screenshots/events%20(3).png) | ![Dashboard](screenshots/events%20(4).png) |
+
+| Events management | More tools |
+|---|---|
+| ![Events](screenshots/events%20(1).png) | ![More](screenshots/events%20(2).png) |
 
 ## 🧑‍🎓 Student Registration Flow
 
@@ -113,6 +122,7 @@ telegram-event-register-bot/
 │   └── bot.py              # Main bot code
 ├── deploy/
 │   └── register-bot.service  # systemd service template
+├── screenshots/            # README screenshots
 ├── requirements.txt        # Dependencies (openpyxl only)
 ├── .env.example            # Example environment variables
 ├── config.example.json     # Example admin config
@@ -135,19 +145,12 @@ Runtime files such as `register.db`, `config.json`, `bot.log`, `offset.txt`, and
 
 ---
 
-### 📬 Contact
+## 📬 Contact
 
-<div align="left">
-  <a href="https://www.linkedin.com/in/shahzadhassanpour" target="_blank" style="display: inline-block; margin-right: 10px; vertical-align: middle;">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" height="35" width="35" alt="LinkedIn"/>
-  </a>
-  <a href="https://t.me/Shahzad_hpr" target="_blank" style="display: inline-block; margin-right: 10px; vertical-align: middle;">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" height="35" width="35" alt="Telegram"/>
-  </a>
-  <a href="mailto:hprshahzad29@gmail.com" target="_blank" style="display: inline-block; margin-right: 10px; vertical-align: middle;">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Gmail_Icon.png" height="35" width="35" alt="Email"/>
-  </a>
-</div>
+- 💻 GitHub: [@Shahzadhpr](https://github.com/Shahzadhpr)
+- 💼 LinkedIn: [Shahzad Hassanpour](https://www.linkedin.com/in/shahzadhassanpour)
+- ✈️ Telegram: [@Shahzad_hpr](https://t.me/Shahzad_hpr)
+- 🛡️ Web penetration testing channel (Persian): [WebSec](https://t.me/WebSec_FA)
 
 ## ⭐ Support & Feedback
 
