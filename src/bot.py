@@ -3,8 +3,6 @@
 """Register — reusable Telegram event-registration bot.
 
 Islamic Azad University, Shahrood branch.
-Display name: Register
-Username: @AzadShahroodRegisterBot
 
 Stdlib only, except openpyxl for the Excel export.
 Polling via getUpdates (no webhook).
